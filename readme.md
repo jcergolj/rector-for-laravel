@@ -51,6 +51,11 @@ This will copy `rector.php` from the package into the root of your Laravel proje
 
 You can then modify this file to suit your project-specific rules and paths.
 
+If you already published `rector.php`, remove `earlyReturn: true` and
+`instanceOf: true` from `withPreparedSets()` and keep `codeQuality: true`.
+If your config registers `NewlineAfterStatementRector`, remove it and use
+`BlankLineBetweenStatementsRector`, which is already enabled in the default config.
+
 ---
 
 ### 🟡 Option 2: Use the Config Directly from the Package
